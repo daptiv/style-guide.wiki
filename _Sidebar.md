@@ -1,9 +1,9 @@
-**Daptiv Style & Pattern Guide Wiki (draft)**
+### **Daptiv Style & Pattern Guide Wiki (draft)**
 
 * [Home](https://github.com/daptiv/style-guide/wiki)
 
-[**Design Guidelines**](https://github.com/daptiv/style-guide/wiki/Design-Guidelines)
+[**1. Design Guidelines**](https://github.com/daptiv/style-guide/wiki/Design-Guidelines)
 
 * [Design Principles](https://github.com/daptiv/style-guide/wiki/Design-Guidelines#design-principles)
 
-[**Resources**](https://github.com/daptiv/style-guide/wiki/Resources)
+[**2. Resources**](https://github.com/daptiv/style-guide/wiki/Resources)

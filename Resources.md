@@ -1,0 +1,17 @@
+### Design Principles
+* https://uxmag.com/articles/guiding-principles-for-ux-designers
+* http://www.lukew.com/ff/entry.asp?854
+* https://articles.uie.com/creating-design-principles/
+* http://www.slideshare.net/whitneyhess/design-principles-the-philosophy-of-ux
+* https://www.smashingmagazine.com/2015/12/design-principles-to-evaluate-your-product/
+* https://www.google.com/about/company/philosophy/
+* https://www.facebook.com/note.php?note_id=118951047792
+* https://principles.adactio.com/
+
+### Brand Attributes
+* https://medium.com/building-asana/circling-ourselves-the-story-behind-asana-s-rebrand-e8247516705a#.tdiz5tl21
+
+### Style Guide Examples
+* http://www.yelp.com/styleguide
+* http://engineeringblog.yelp.com/2014/02/yelps-got-style-and-the-guide-to-back-it-up.html
+* https://www.lightningdesignsystem.com/

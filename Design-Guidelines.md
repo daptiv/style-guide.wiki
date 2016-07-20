@@ -1,6 +1,6 @@
-# Design Guidelines
-
 what are design guidelines
+
+***
 
 ## Design Principles 
 
@@ -12,5 +12,8 @@ adfasdf asdf asdf adf asd
 
 ### 2.  Principle #2
 ### 3.  Principle #3
+
+
+***
 
 ## Brand Attributes, Personality and Tone

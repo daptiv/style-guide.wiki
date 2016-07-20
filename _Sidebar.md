@@ -3,3 +3,5 @@
 * [About this guide](https://github.com/daptiv/style-guide/wiki)
 
 **Design Guidelines**
+
+* [Design Principles](https://github.com/daptiv/style-guide/wiki/_new#design-principles)

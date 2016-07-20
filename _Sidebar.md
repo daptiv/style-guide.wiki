@@ -2,6 +2,6 @@
 
 * [About this guide](https://github.com/daptiv/style-guide/wiki)
 
-**Design Guidelines**
+[**Design Guidelines**](https://github.com/daptiv/style-guide/wiki/Design-Guidelines)
 
-* [Design Principles](https://github.com/daptiv/style-guide/wiki/_new#design-principles)
+* [Design Principles](https://github.com/daptiv/style-guide/wiki/Design-Guidelines#design-principles)

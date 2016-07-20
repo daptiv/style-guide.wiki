@@ -6,4 +6,4 @@
 
 * [Design Principles](https://github.com/daptiv/style-guide/wiki/Design-Guidelines#design-principles)
 
-[**2. Resources**](https://github.com/daptiv/style-guide/wiki/Resources)
+[**2. Other Resources**](https://github.com/daptiv/style-guide/wiki/Resources)

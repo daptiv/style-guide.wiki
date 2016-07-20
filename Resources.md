@@ -4,6 +4,7 @@
 * https://articles.uie.com/creating-design-principles/
 * http://www.slideshare.net/whitneyhess/design-principles-the-philosophy-of-ux
 * https://www.smashingmagazine.com/2015/12/design-principles-to-evaluate-your-product/
+* https://msdn.microsoft.com/en-us/library/dn742491.aspx
 * https://www.google.com/about/company/philosophy/
 * https://www.facebook.com/note.php?note_id=118951047792
 * https://principles.adactio.com/

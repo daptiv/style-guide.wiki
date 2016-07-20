@@ -1,6 +1,6 @@
 **Daptiv Style & Pattern Guide Wiki (draft)**
 
-* [About this guide](https://github.com/daptiv/style-guide/wiki)
+* [Home](https://github.com/daptiv/style-guide/wiki)
 
 [**Design Guidelines**](https://github.com/daptiv/style-guide/wiki/Design-Guidelines)
 

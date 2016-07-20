@@ -4,11 +4,11 @@ what are design guidelines
 
 ## Design Principles 
 
-What are design principles?
+- What are design principles?
 
-### 1.  Principle #1
+  ### 1.  Principle #1
 
-adfasdf asdf asdf adf asd
+    - adfasdf asdf asdf adf asd
 
 ### 2.  Principle #2
 ### 3.  Principle #3

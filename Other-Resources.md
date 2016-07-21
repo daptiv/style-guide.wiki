@@ -20,3 +20,4 @@
 
 ### Platform and Screens 
 * http://www.webdesignerdepot.com/2011/02/the-8020-rule-applied-to-web-design/
+* https://www.mobify.com/insights/m-dot-vs-responsive-vs-adaptive-whats-the-right-solution-for-your-company/

@@ -20,4 +20,5 @@
 
 ### Platform and Screens 
 * http://www.webdesignerdepot.com/2011/02/the-8020-rule-applied-to-web-design/
+* https://medium.com/@scottjenson/small-is-beautiful-why-desktop-ux-still-has-something-to-teach-mobile-c7e4e02e095#.ml7sk3l96
 * https://www.mobify.com/insights/m-dot-vs-responsive-vs-adaptive-whats-the-right-solution-for-your-company/

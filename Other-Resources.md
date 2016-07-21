@@ -2,6 +2,7 @@
 * https://uxmag.com/articles/guiding-principles-for-ux-designers
 * http://www.lukew.com/ff/entry.asp?854
 * https://articles.uie.com/creating-design-principles/
+* https://medium.com/enterprise-ux/design-patterns-49b0396ddb76#.p3a671whd
 * http://www.slideshare.net/whitneyhess/design-principles-the-philosophy-of-ux
 * https://www.smashingmagazine.com/2015/12/design-principles-to-evaluate-your-product/
 * https://msdn.microsoft.com/en-us/library/dn742491.aspx

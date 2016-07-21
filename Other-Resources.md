@@ -17,3 +17,6 @@
 * http://www.yelp.com/styleguide
 * http://engineeringblog.yelp.com/2014/02/yelps-got-style-and-the-guide-to-back-it-up.html
 * https://www.lightningdesignsystem.com/
+
+### Platform and Screens 
+* http://www.webdesignerdepot.com/2011/02/the-8020-rule-applied-to-web-design/

@@ -17,18 +17,18 @@
 
 ## 2. DESIGN GOALS
 
-- **Innovative**
+- ### **Innovative**
     - We want to think out of the box and design great solutions. 
 	
 	
-- **Empowering** 
+- ### **Empowering** 
     - We want to enable our users to move with speed, efficiency and effectiveness. By taking care of their ordinary tasks and giving them the tools they need we support and empower them to focus on the things that matter most. 
 
 
-- **Steadfast**
+- ### **Steadfast**
     - We want to equip our users with honest and reliable data that they may make smart decisions with confidence and accuracy. Building trust is key. 
 		
-- **Thoughtful**
+- ### **Thoughtful**
     - We want to demonstrate cognizance and respect for our users' work and goals by being attentive to their needs and creating thoughtful and meaningful design. 
 
 ***
@@ -96,4 +96,21 @@
 
 ***
 
-## Brand Attributes, Personality and Tone
+## 3. DESIGN ATTRIBUTES
+
+- ### **Platform Strategy**
+
+    - **Laptop-first: Laptop-optimised, tablet-enabled.**
+        - A computer (desktop/laptop) is the primary platform on which Daptiv is used. People do serious editing. People use multiple windows at a time. People need to access files.  Mobile usage, in addition to computer usage, may be desired for a few specific activities.
+
+
+   - **Design to fit 1366x768 laptop screen.**
+       - Min width = 1366px. No horizontal scrolling when browser is at full screen
+
+   - **Designing for Mobile Phone**
+
+
+   - **Scrolling Strategy**
+
+   - **Input Method**
+

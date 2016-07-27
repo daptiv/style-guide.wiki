@@ -96,7 +96,7 @@
 
 ***
 
-## 3. DESIGN ATTRIBUTES
+## 3. DESIGN STRATEGIES
 
 - ### **Platform Strategy**
 
@@ -108,9 +108,38 @@
        - Min width = 1366px. No horizontal scrolling when browser is at full screen
 
    - **Designing for Mobile Phone**
-
+       - If an application is required to work on a mobile phone in addition to larger screen size, ensure that on a small screen the top 20% of the most used functionality (that is responsible for 80% of the results) is easily accessible. 
 
    - **Scrolling Strategy**
+       - Use browser scroll as far as possible (?)
 
    - **Input Method**
+       - Where possible avoid hover or rollover tooltip effects to accommodate touch screen devices, but prioritise a clutter-free screen and maximising content over enabling for touch. 
 
+- ### **Cross-Browser Strategy**
+
+- ### **Keyboard Navigation**
+
+- ### **Iconography**
+
+- ### **Accessibility**
+
+
+***
+
+## 4. DESIGN ATTRIBUTES
+
+- ### **Attributes**
+
+- ### **Colours**
+
+- ### **Fonts**
+
+- ### **Voice and Tone**
+
+- ### **Motion and Animation**
+
+
+*** 
+
+## 5. DESIGN PATTERNS

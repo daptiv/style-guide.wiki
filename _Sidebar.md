@@ -4,6 +4,14 @@
 
 [**1. Design Guidelines**](https://github.com/daptiv/style-guide/wiki/Design-Guidelines)
 
-* [Design Principles](https://github.com/daptiv/style-guide/wiki/Design-Guidelines#design-principles)
+* [Our Users](https://github.com/daptiv/style-guide/wiki/DESIGN-GUIDELINES#1-our-users)
+
+* [Design Goals](https://github.com/daptiv/style-guide/wiki/DESIGN-GUIDELINES#2-design-goals)
+
+* [Design Principles](https://github.com/daptiv/style-guide/wiki/DESIGN-GUIDELINES#3-design-principles)
+
+* [Design Attributes](https://github.com/daptiv/style-guide/wiki/DESIGN-GUIDELINES#4-design-attributes)
+
+* [Design Patterns](https://github.com/daptiv/style-guide/wiki/DESIGN-GUIDELINES#5-design-patterns)
 
 [**2. Other Resources**](https://github.com/daptiv/style-guide/wiki/Other-Resources)

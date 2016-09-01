@@ -10,6 +10,8 @@
 
 * [Design Principles](https://github.com/daptiv/style-guide/wiki/DESIGN-GUIDELINES#3-design-principles)
 
+* [Design Strategies](https://github.com/daptiv/style-guide/wiki/DESIGN-GUIDELINES#3-design-strategies)
+
 * [Design Attributes](https://github.com/daptiv/style-guide/wiki/DESIGN-GUIDELINES#4-design-attributes)
 
 * [Design Patterns](https://github.com/daptiv/style-guide/wiki/DESIGN-GUIDELINES#5-design-patterns)

@@ -96,7 +96,7 @@
 
 ***
 
-## 3. DESIGN STRATEGIES
+## 4. DESIGN STRATEGIES
 
 - ### **Platform Strategy**
 
@@ -127,7 +127,7 @@
 
 ***
 
-## 4. DESIGN ATTRIBUTES
+## 5. DESIGN ATTRIBUTES
 
 - ### **Attributes**
 
@@ -142,4 +142,4 @@
 
 *** 
 
-## 5. DESIGN PATTERNS
+## 6. DESIGN PATTERNS
